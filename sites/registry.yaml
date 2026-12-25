@@ -307,3 +307,14 @@ sites:
     vods: 297
     lines: 594
     filtered: 7
+- key: '666'
+  name: '666'
+  base_url: https://wyswspfjkn6842.forum
+  adapter: auto
+  tier: 0
+  enabled: true
+  origin:
+    type: issue
+    issue: 8
+    at: '2026-12-25T21:39:18+00:00'
+  last_run: {}

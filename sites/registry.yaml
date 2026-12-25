@@ -294,11 +294,16 @@ sites:
 - key: ffzy-tv
   name: 无尽
   base_url: http://ffzy.tv
-  adapter: auto
-  tier: 0
+  adapter: maccms_v10
+  tier: 1
   enabled: true
   origin:
     type: issue
     issue: 7
     at: '2026-12-25T08:49:31+00:00'
-  last_run: {}
+  last_run:
+    at: '2026-12-25T08:51:09+00:00'
+    status: ok
+    vods: 297
+    lines: 594
+    filtered: 7

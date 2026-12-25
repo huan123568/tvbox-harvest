@@ -31,6 +31,21 @@
       }
     },
     {
+      "key": "ffzy-tv",
+      "name": "无尽",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.4
+      }
+    },
+    {
       "key": "guangsu",
       "name": "光速资源",
       "type": 1,
@@ -172,7 +187,7 @@
       "api": "https://yhzy.men/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+      "filterable": 0,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -233,8 +248,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-51733962570",
-  "generated_at": "2026-12-25T05:46:10+00:00",
+  "version": "direct-51757996869",
+  "generated_at": "2026-12-25T08:51:52+00:00",
   "generated_by": "tvbox-harvest",
   "_carried_over": [
     "dbzy",
@@ -248,6 +263,7 @@
     "subozy",
     "tyyszy",
     "validation-lziapi",
+    "yhzy-men",
     "zuida"
   ]
 }

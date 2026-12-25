@@ -275,3 +275,14 @@ sites:
     vods: 0
     lines: 0
     filtered: 0
+- key: yhzy-men
+  name: yhzy.men
+  base_url: https://yhzy.men
+  adapter: auto
+  tier: 0
+  enabled: true
+  origin:
+    type: issue
+    issue: 6
+    at: '2026-12-25T05:43:56+00:00'
+  last_run: {}

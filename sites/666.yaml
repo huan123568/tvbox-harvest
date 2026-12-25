@@ -29,7 +29,68 @@ tvbox: {}
 detect:
   version: 1
   stale: false
-  evidence: {}
+  evidence:
+    stages:
+      - stage: preflight
+        status: 200
+        server: cloudflare
+        robots_status: 200
+        go_default_404: false
+      - stage: tier1_no_match
+        tried:
+          - path: /api.php/provide/vod/
+            status: 404
+            json: false
+          - path: /api.php/provide/vod/at/json/
+            status: 404
+            json: false
+          - path: /api.php/provide/vod
+            status: 404
+            json: false
+          - path: /api/provide/vod/
+            status: 404
+            json: false
+      - stage: tier2_no_match
+        candidates_tried: 0
+      - stage: tier3_probe
+        sample: https://wyswspfjkn6842.forum/type/id/631.html
+        static_m3u8: 0
+        extracted_episodes: 0
+        player_marker_count: 0
+      - stage: tier4_error
+        error: "Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell\n\
+          ╔═════════════════════════════"
+      - stage: indeterminate
+    notes: []
+    facts:
+      server: cloudflare
+      html_bytes: 168978
+      is_html: true
+      maccms_markers: []
+      detail_link_clusters:
+        - pattern: /type/id/{slug}.html
+          count: 242
+        - pattern: /info/id/{slug}.html
+          count: 75
+        - pattern: /aa
+          count: 18
+        - pattern: /{slug}.html
+          count: 12
+        - pattern: /nfavdh
+          count: 11
+        - pattern: /热爱生活.html
+          count: 11
+        - pattern: /bola/{slug}.html
+          count: 11
+        - pattern: /ly
+          count: 11
+      detail_html_bytes: 121278
+      detail_sample_url: https://wyswspfjkn6842.forum/type/id/631.html
+      detail_cluster: /type/id/{slug}.html
+  checked_at: '2026-12-25T21:40:23+00:00'
+  result: auto
+  tier: 0
+  status: unknown
 fields: {}
 selectors: {}
 browser: {}

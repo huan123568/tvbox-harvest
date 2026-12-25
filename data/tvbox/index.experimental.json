@@ -181,6 +181,21 @@
       }
     },
     {
+      "key": "yhzy-men",
+      "name": "yhzy.men",
+      "type": 1,
+      "api": "https://yhzy.men/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.4
+      }
+    },
+    {
       "key": "zhuiying",
       "name": "追影",
       "type": 1,
@@ -248,14 +263,23 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "experimental-51682754317",
-  "generated_at": "2026-12-24T23:05:58+00:00",
+  "version": "experimental-51733962570",
+  "generated_at": "2026-12-25T05:46:10+00:00",
   "generated_by": "tvbox-harvest",
-  "gateway": "https://tvbox.myeven.ccwu.cc",
   "_carried_over": [
     "dbzy",
+    "ffzy",
+    "guangsu",
+    "jinyingzy",
+    "jszy",
+    "lxyy-4k60",
+    "lzizy",
     "mtzy",
     "p2100",
-    "zhuiying"
+    "subozy",
+    "tyyszy",
+    "validation-lziapi",
+    "zhuiying",
+    "zuida"
   ]
 }

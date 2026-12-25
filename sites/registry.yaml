@@ -278,11 +278,16 @@ sites:
 - key: yhzy-men
   name: yhzy.men
   base_url: https://yhzy.men
-  adapter: auto
-  tier: 0
+  adapter: maccms_v10
+  tier: 1
   enabled: true
   origin:
     type: issue
     issue: 6
     at: '2026-12-25T05:43:56+00:00'
-  last_run: {}
+  last_run:
+    at: '2026-12-25T05:45:46+00:00'
+    status: ok
+    vods: 291
+    lines: 291
+    filtered: 10

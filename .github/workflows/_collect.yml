@@ -69,7 +69,7 @@ jobs:
       matrix: ${{ steps.build.outputs.matrix }}
       count: ${{ steps.build.outputs.count }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           # Check out the tip of the triggering branch, not the SHA the event fired on.
           #
@@ -84,7 +84,7 @@ jobs:
           # upstream and then fail on `git pull --rebase`.
           ref: ${{ github.ref_name }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: pip
@@ -129,7 +129,7 @@ jobs:
       max-parallel: 4          # caps total pressure on upstream sites
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           # Check out the tip of the triggering branch, not the SHA the event fired on.
           #
@@ -144,7 +144,7 @@ jobs:
           # upstream and then fail on `git pull --rebase`.
           ref: ${{ github.ref_name }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: pip
@@ -212,7 +212,7 @@ jobs:
       summary: ${{ steps.summarise.outputs.summary }}
       sites_ok: ${{ steps.summarise.outputs.sites_ok }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           # Check out the tip of the triggering branch, not the SHA the event fired on.
           #
@@ -227,7 +227,7 @@ jobs:
           # upstream and then fail on `git pull --rebase`.
           ref: ${{ github.ref_name }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: pip

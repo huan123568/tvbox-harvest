@@ -29,7 +29,57 @@ tvbox: {}
 detect:
   version: 1
   stale: false
-  evidence: {}
+  evidence:
+    stages:
+      - stage: preflight
+        status: 200
+        server: nginx
+        robots_status: 200
+        go_default_404: false
+      - stage: tier1_no_match
+        tried:
+          - path: /api.php/provide/vod/
+            status: 200
+            json: false
+          - path: /api.php/provide/vod/at/json/
+            status: 200
+            json: false
+          - path: /api.php/provide/vod
+            status: 200
+            json: false
+          - path: /api/provide/vod/
+            status: 404
+            json: false
+      - stage: tier2_no_match
+        candidates_tried: 0
+      - stage: no_dominant_detail_cluster
+        clusters: 6
+      - stage: tier4_skipped
+        reason: no detail url sample
+      - stage: indeterminate
+    notes: []
+    facts:
+      server: nginx
+      html_bytes: 9834
+      is_html: true
+      maccms_markers: []
+      detail_link_clusters:
+        - pattern: /vodtype/{n}
+          count: 4
+        - pattern: /jlhs
+          count: 3
+        - pattern: /label/sortcn
+          count: 1
+        - pattern: /label/sortjp
+          count: 1
+        - pattern: /label/sortnu
+          count: 1
+        - pattern: /label/sortfl
+          count: 1
+  checked_at: '2026-12-28T08:12:40+00:00'
+  result: auto
+  tier: 0
+  status: unknown
 fields: {}
 selectors: {}
 browser: {}

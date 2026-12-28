@@ -323,3 +323,14 @@ sites:
     vods: 0
     lines: 0
     filtered: 0
+- key: '1'
+  name: '1'
+  base_url: https://w3c.acgsp49.cc
+  adapter: auto
+  tier: 0
+  enabled: true
+  origin:
+    type: issue
+    issue: 13
+    at: '2026-12-28T08:08:16+00:00'
+  last_run: {}

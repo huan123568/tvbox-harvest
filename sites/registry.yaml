@@ -345,3 +345,14 @@ sites:
     issue: 14
     at: '2026-12-28T08:08:47+00:00'
   last_run: {}
+- key: '6'
+  name: '6'
+  base_url: https://wua-wzed-8bj.hscwang-stud8y12m.top
+  adapter: auto
+  tier: 0
+  enabled: true
+  origin:
+    type: issue
+    issue: 15
+    at: '2026-12-28T08:09:20+00:00'
+  last_run: {}
